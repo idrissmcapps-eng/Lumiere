@@ -1,0 +1,6 @@
+{
+  "name": "Lumière",
+  "description": "Un launcher de tablette inspiré d'iPadOS avec widgets en direct, dock flottant vitré, dossiers, Bibliothèque d'apps, recherche Spotlight et Centre de contrôle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

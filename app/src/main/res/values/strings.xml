@@ -1,0 +1,124 @@
+<resources>
+    <string name="app_name">Lumière</string>
+    <string name="launcher_role_label">Écran d\'accueil Lumière</string>
+
+    <!-- Navigation & General -->
+    <string name="action_done">OK</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_save">Enregistrer</string>
+    <string name="action_create">Créer</string>
+    <string name="action_close">Fermer</string>
+    <string name="action_search">Rechercher</string>
+    <string name="action_open">Ouvrir</string>
+    <string name="action_reset">Réinitialiser</string>
+
+    <!-- Home Screen -->
+    <string name="home_edit_mode">Modifier</string>
+    <string name="home_add_folder">Nouveau dossier</string>
+    <string name="home_app_library">Bibliothèque</string>
+    <string name="home_today_view">Aujourd\'hui</string>
+    <string name="home_empty_apps_title">Aucune application détectée</string>
+    <string name="home_empty_apps_subtitle">Les applications installées sur votre appareil apparaîtront ici automatiquement.</string>
+
+    <!-- Widgets -->
+    <string name="widget_battery">Batterie</string>
+    <string name="widget_battery_charging">En charge</string>
+    <string name="widget_battery_on_battery">Sur batterie</string>
+    <string name="widget_memory">Mémoire</string>
+    <string name="widget_storage">Stockage</string>
+    <string name="widget_storage_free">%1$s libres</string>
+    <string name="widget_ram_used">%1$s / %2$s</string>
+    <string name="widget_calendar">Calendrier</string>
+    <string name="widget_notes">Notes rapides</string>
+    <string name="widget_notes_hint">Écrire un rappel ou une note…</string>
+    <string name="widget_clock">Horloge</string>
+
+    <!-- Context Menu -->
+    <string name="menu_app_info">Infos de l\'app</string>
+    <string name="menu_pin_dock">Épingler au Dock</string>
+    <string name="menu_unpin_dock">Retirer du Dock</string>
+    <string name="menu_add_to_folder">Ajouter à un dossier</string>
+    <string name="menu_remove_from_folder">Sortir du dossier</string>
+    <string name="menu_hide_from_home">Retirer de l\'écran d\'accueil</string>
+    <string name="menu_show_on_home">Ajouter à l\'écran d\'accueil</string>
+    <string name="menu_uninstall">Désinstaller</string>
+    <string name="menu_move_left">Déplacer à gauche</string>
+    <string name="menu_move_right">Déplacer à droite</string>
+
+    <!-- Folders -->
+    <string name="folder_default_name">Dossier</string>
+    <string name="folder_name_hint">Nom du dossier</string>
+    <string name="folder_create_title">Créer un dossier</string>
+    <string name="folder_pick_title">Choisir un dossier</string>
+    <string name="folder_empty">Aucun élément</string>
+    <string name="folder_delete">Supprimer le dossier</string>
+
+    <!-- App Library -->
+    <string name="library_title">Bibliothèque d\'apps</string>
+    <string name="library_search_hint">Rechercher dans la bibliothèque</string>
+    <string name="library_view_categories">Catégories</string>
+    <string name="library_view_list">Liste A–Z</string>
+    <string name="cat_suggestions">Suggestions</string>
+    <string name="cat_recent">Ajouts &amp; récents</string>
+    <string name="cat_productivity">Productivité</string>
+    <string name="cat_social">Social &amp; Messages</string>
+    <string name="cat_entertainment">Médias &amp; Loisirs</string>
+    <string name="cat_creativity">Créativité &amp; Photo</string>
+    <string name="cat_utilities">Utilitaires</string>
+    <string name="cat_games">Jeux</string>
+    <string name="cat_other">Système &amp; Autres</string>
+
+    <!-- Spotlight -->
+    <string name="spotlight_placeholder">Rechercher une app, un réglage ou calculer…</string>
+    <string name="spotlight_section_apps">Applications</string>
+    <string name="spotlight_section_calc">Calculatrice</string>
+    <string name="spotlight_section_shortcuts">Réglages rapides</string>
+    <string name="spotlight_section_web">Recherche web</string>
+    <string name="spotlight_web_query">Rechercher « %1$s » sur le web</string>
+    <string name="spotlight_no_results">Aucun résultat pour « %1$s »</string>
+
+    <!-- Control Center -->
+    <string name="cc_title">Centre de contrôle</string>
+    <string name="cc_connectivity">Connectivité</string>
+    <string name="cc_wifi">Wi-Fi</string>
+    <string name="cc_wifi_connected">Connecté</string>
+    <string name="cc_wifi_offline">Hors ligne</string>
+    <string name="cc_bluetooth">Bluetooth</string>
+    <string name="cc_airplane">Avion</string>
+    <string name="cc_mobile_data">Données</string>
+    <string name="cc_brightness">Luminosité</string>
+    <string name="cc_volume">Volume</string>
+    <string name="cc_appearance">Apparence du verre</string>
+    <string name="cc_glass_auto">Auto</string>
+    <string name="cc_glass_light">Clair</string>
+    <string name="cc_glass_dark">Sombre</string>
+    <string name="cc_wallpaper">Fond d\'écran</string>
+    <string name="cc_wallpaper_aurora">Aurore</string>
+    <string name="cc_wallpaper_dune">Dune</string>
+    <string name="cc_wallpaper_abyss">Abysse</string>
+    <string name="cc_wallpaper_gallery">Photo</string>
+    <string name="cc_icon_size">Taille des icônes</string>
+    <string name="cc_size_compact">Compact</string>
+    <string name="cc_size_standard">Standard</string>
+    <string name="cc_size_large">Grand</string>
+    <string name="cc_show_labels">Noms des apps</string>
+    <string name="cc_clock_style">Horloge analogique</string>
+    <string name="cc_set_default_launcher">Définir par défaut</string>
+    <string name="cc_system_settings">Réglages Android</string>
+    <string name="cc_edit_home">Organiser l\'accueil</string>
+    <string name="cc_hidden_apps">Apps masquées (%1$d)</string>
+    <string name="cc_restore_hidden">Restaurer tout</string>
+    <string name="cc_sound_settings">Son</string>
+    <string name="cc_display_settings">Affichage</string>
+    <string name="cc_battery_settings">Batterie</string>
+    <string name="cc_storage_settings">Stockage</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_open_control_center">Ouvrir le Centre de contrôle</string>
+    <string name="cd_open_spotlight">Ouvrir la recherche Spotlight</string>
+    <string name="cd_open_app_library">Ouvrir la Bibliothèque d\'apps</string>
+    <string name="cd_wallpaper_background">Fond d\'écran du lanceur</string>
+    <string name="cd_folder_icon">Dossier %1$s</string>
+    <string name="cd_app_icon">Application %1$s</string>
+    <string name="cd_page_indicator">Page %1$d sur %2$d</string>
+</resources>
